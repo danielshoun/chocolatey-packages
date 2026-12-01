@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>lumo</id>
+    <version>0.5.11</version>
+    <packageSourceUrl>https://github.com/danielshoun/chocolatey-packages/tree/main/lumo</packageSourceUrl>
+    <owners>Danny Shoun</owners>
+    <!-- == SOFTWARE SPECIFIC SECTION == -->
+    <title>Lumo</title>
+    <authors>Proton AG</authors>
+    <projectUrl>https://proton.me/lumo</projectUrl>
+    <iconUrl>https://rawcdn.githack.com/danielshoun/chocolatey-packages/959f3867eb4c4d08d4763bcee47dd1da30613bf6/lumo/icon.png</iconUrl>
+    <licenseUrl>https://github.com/ProtonLumo/lumo-desktop/blob/master/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/ProtonLumo/lumo-desktop</projectSourceUrl>
+    <docsUrl>https://proton.me/support/lumo</docsUrl>
+    <tags>lumo proton ai assistant chat privacy</tags>
+    <summary>The desktop app for Lumo, Proton's privacy-first AI assistant.</summary>
+    <description>The desktop app for Lumo, Proton's privacy-first AI assistant.</description>
+    <releaseNotes>https://github.com/ProtonLumo/lumo-desktop/blob/master/changelog.md</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
