@@ -19,6 +19,11 @@ $packageConfigs = @(
     Nuspec = 'zed-editor/zed-editor.nuspec'
     ValidationScript = '.github/scripts/validate-zed-editor-package.ps1'
   }
+  [pscustomobject]@{
+    Id = 'lumo'
+    Nuspec = 'lumo/lumo.nuspec'
+    ValidationScript = '.github/scripts/validate-lumo-package.ps1'
+  }
 )
 
 function Set-StepOutput {

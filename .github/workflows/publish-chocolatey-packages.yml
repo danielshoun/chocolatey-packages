@@ -8,9 +8,11 @@ on:
       - '.github/scripts/detect-chocolatey-version-bumps.ps1'
       - '.github/scripts/publish-chocolatey-package.ps1'
       - '.github/scripts/validate-alire-package.ps1'
+      - '.github/scripts/validate-lumo-package.ps1'
       - '.github/scripts/validate-zed-editor-package.ps1'
       - '.github/workflows/publish-chocolatey-packages.yml'
       - 'alire/**'
+      - 'lumo/**'
       - 'zed-editor/**'
 
 permissions:
