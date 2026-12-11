@@ -24,6 +24,11 @@ $packageConfigs = @(
     Nuspec = 'lumo/lumo.nuspec'
     ValidationScript = '.github/scripts/validate-lumo-package.ps1'
   }
+  [pscustomobject]@{
+    Id = 'lumo-code'
+    Nuspec = 'lumo-code/lumo-code.nuspec'
+    ValidationScript = '.github/scripts/validate-lumo-code-package.ps1'
+  }
 )
 
 function Set-StepOutput {
