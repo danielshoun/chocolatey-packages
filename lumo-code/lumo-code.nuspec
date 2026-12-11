@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>lumo-code</id>
+    <version>0.6.5</version>
+    <packageSourceUrl>https://github.com/danielshoun/chocolatey-packages/tree/main/lumo-code</packageSourceUrl>
+    <owners>Danny Shoun</owners>
+    <!-- == SOFTWARE SPECIFIC SECTION == -->
+    <title>Lumo Code</title>
+    <authors>Proton AG</authors>
+    <projectUrl>https://proton.me/lumo/code</projectUrl>
+    <iconUrl>https://rawcdn.githack.com/danielshoun/chocolatey-packages/05148f592bbcc18543a3b542700ebb54906bad8f/lumo-code/icon.png</iconUrl>
+    <licenseUrl>https://github.com/ProtonLumo/lumo-code/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/ProtonLumo/lumo-code</projectSourceUrl>
+    <docsUrl>https://github.com/ProtonLumo/lumo-code/blob/main/docs/kb/README.md</docsUrl>
+    <bugTrackerUrl>https://github.com/ProtonLumo/lumo-code/issues</bugTrackerUrl>
+    <tags>lumo-code lumo proton ai coding agent cli terminal privacy</tags>
+    <summary>A privacy-first AI coding agent for your terminal, built on Proton Lumo.</summary>
+    <description>A privacy-first AI coding agent for your terminal, built on Proton Lumo.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
