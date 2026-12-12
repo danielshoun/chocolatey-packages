@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>lumo-code</id>
-    <version>0.6.5</version>
+    <version>0.6.6</version>
     <packageSourceUrl>https://github.com/danielshoun/chocolatey-packages/tree/main/lumo-code</packageSourceUrl>
     <owners>Danny Shoun</owners>
     <!-- == SOFTWARE SPECIFIC SECTION == -->
