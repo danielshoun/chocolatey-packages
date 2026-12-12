@@ -1,12 +1,12 @@
 $ErrorActionPreference = 'Stop'
-$url64 = 'https://lumo.protondownload.com/windows/0.5.11/Lumo-0.5.11-setup.exe'
+$url64 = 'https://lumo.protondownload.com/windows/0.5.12/Lumo-0.5.12-setup.exe'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
   url64          = $url64
   softwareName   = 'Lumo'
-  checksum64     = '614b2e5ec6aed178950ff0525f7785bb6d6ad3c35d99ae1e67d09bb562e13081d6dcd1b57ec994829632b1c7234631444297060e2076d40600304a3600cd861b'
+  checksum64     = '4094e6d916968892470a91dc6bd93b169c4ab1f6b9a6c1e2cdd5f87ba9a53aae4669797f18d04215761a52847c80af5d6bf30c63a8572661cce918a1c77a8f1a'
   checksumType64 = 'sha512'
   silentArgs     = '/S'
 }
